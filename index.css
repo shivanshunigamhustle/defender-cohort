@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+#main {
+  height: 100%;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 800px 900px 1fr;
+  grid-template-rows: 1fr 1fr;
+  grid-template-areas: "middlehead header header header" "middlehead midle midbot centr ";
+  gap: 20px;
+  padding: 10px;
+}
+#main header {
+  grid-area: header;
+  background-image: url(./def.jpg);
+  background-size: cover;
+  background-position: center;
+}
+#main .middlehead {
+  grid-area: middlehead;
+  background-image: url(./def2.jpg);
+  background-size: cover;
+  background-position: center;
+}
+#main .midle {
+  grid-area: midle;
+  background-image: url(./def3.png);
+  background-size: cover;
+  background-position: center;
+}
+#main .midbot {
+  grid-area: midbot;
+  background-image: url(./def4.jpg);
+  background-size: cover;
+  background-position: center;
+}
+#main .centr {
+  grid-area: centr;
+  background-image: url(./def5.jpg);
+  background-size: cover;
+  background-position: center;
+}/*# sourceMappingURL=index.css.map */
